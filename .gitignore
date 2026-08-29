@@ -1,41 +1,66 @@
-# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+# OSX
+#
+.DS_Store
 
-# dependencies
+# Xcode
+#
+build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+project.xcworkspace
+xcuserdata/
+ios/build/
+ios/Pods/
+ios/vendor/bundle/
+*.xcode.env.local
+
+# Android/IntelliJ
+#
+android/build/
+android/app/build/
+android/.gradle/
+android/.idea
+android/local.properties
+*.iml
+*.hprof
+.cxx/
+*.keystore
+!debug.keystore
+
+# node.js
+#
 node_modules/
+npm-debug.log
+yarn-error.log
 
-# Expo
-.expo/
-dist/
-web-build/
-expo-env.d.ts
+# fastlane
+#
+*/fastlane/report.xml
+*/fastlane/Preview.html
+*/fastlane/screenshots
+*/fastlane/test_output
 
-# Native
-.kotlin/
-*.orig.*
-*.jks
-*.p8
-*.p12
-*.key
-*.mobileprovision
+# Bundle artifact
+*.jsbundle
 
 # Metro
 .metro-health-check*
 
-# debug
-npm-debug.*
-yarn-debug.*
-yarn-error.*
+# Bundled on-device AI models — large binaries, distributed separately (see README)
+android/app/src/main/assets/models/*.gguf
 
-# macOS
-.DS_Store
-*.pem
+# testing
+/coverage
 
-# local env files
-.env*.local
+# IDE
+.idea/
+.vscode/
 
-# typescript
-*.tsbuildinfo
-
-# generated native folders
-/ios
-/android
+# misc
+*.log
+.env
+.env.local
+android/build_log*.txt
